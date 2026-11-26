@@ -85,5 +85,11 @@ the `xattr` command is the only fix for those.
   Juno-6 ranges from the Roland service notes.
 - Built with [JUCE](https://juce.com).
 
+## Licence
+
+Juwen is **freeware**: free to download and use, including for commercial
+music, but not open source and not for redistribution or resale. See
+[LICENSE](LICENSE).
+
 Roland and Juno are trademarks of Roland Corporation. Juwen is an
 independent project and is not affiliated with or endorsed by Roland.
