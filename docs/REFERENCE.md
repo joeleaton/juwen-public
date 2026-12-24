@@ -207,5 +207,10 @@ default. User presets are `.juwen` files in
 
 ## 5. Changelog
 
+### 1.0.1
+* Fixed: the unison DETUNE knob now works on held and legato notes, not
+  just newly struck ones.
+* New striped JUWEN lettering in the top bar.
+
 ### 1.0
 First public release.

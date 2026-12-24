@@ -33,7 +33,7 @@ Ships as **Audio Unit**, **VST3** and **Standalone**.
 Grab the latest build from **[Releases](https://github.com/joeleaton/juwen-public/releases/latest)**.
 
 Direct link to the current version:
-**[Juwen-1.0.zip](https://github.com/joeleaton/juwen-public/releases/download/v1.0/Juwen-1.0.zip)**
+**[Juwen-1.0.1.zip](https://github.com/joeleaton/juwen-public/releases/download/v1.0.1/Juwen-1.0.1.zip)**
 
 Unzip it and follow the install steps below (they're also in the bundled README).
 
@@ -52,7 +52,7 @@ Unzip it and follow the install steps below (they're also in the bundled README)
 
 ## Install (short version)
 
-Unzip `Juwen-1.0.zip` and drag from its `Plug-ins/` folder:
+Unzip `Juwen-1.0.1.zip` and drag from its `Plug-ins/` folder:
 
 - `Juwen.component` → `~/Library/Audio/Plug-Ins/Components/` (Logic, MainStage, GarageBand)
 - `Juwen.vst3` → `~/Library/Audio/Plug-Ins/VST3/` (Ableton Live, Cubase, Reaper, Bitwig, Studio One, …)
